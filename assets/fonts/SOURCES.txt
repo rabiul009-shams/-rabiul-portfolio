@@ -1,0 +1,49 @@
+PORTFOLIO WEB FONTS — ORIGINAL GREEN DESIGN
+Retrieved: 8 December 2026
+
+These unmodified Latin-subset variable WOFF2 files are served by Google Fonts.
+They are bundled locally so the portfolio does not need a live font CDN request.
+Keep the matching SIL Open Font License files with redistributed copies.
+
+SPACE GROTESK
+Local file: space-grotesk-latin.woff2
+Format: WOFF2
+Style: normal
+CSS weight range returned for this download request: 400 700
+Size: 22,288 bytes
+Google Fonts stylesheet:
+https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400..700&display=swap
+Original font asset:
+https://fonts.gstatic.com/s/spacegrotesk/v22/V8mDoQDjQSkFtoMM3T6r8E7mPbF4Cw.woff2
+License: SIL Open Font License, Version 1.1
+Local license: Space-Grotesk-OFL.txt
+License source:
+https://raw.githubusercontent.com/google/fonts/main/ofl/spacegrotesk/OFL.txt
+
+DM SANS
+Local file: dm-sans-latin.woff2
+Format: WOFF2
+Style: normal
+CSS weight range: 100 1000
+The Google Fonts download request includes optical-size range 9..40.
+Size: 62,724 bytes
+Google Fonts stylesheet:
+https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,100..1000&display=swap
+Original font asset:
+https://fonts.gstatic.com/s/dmsans/v17/rP2Hp2ywxg089UriCZOIHQ.woff2
+License: SIL Open Font License, Version 1.1
+Local license: DM-Sans-OFL.txt
+License source:
+https://raw.githubusercontent.com/google/fonts/main/ofl/dmsans/OFL.txt
+
+COMBINED FONT BINARY SIZE
+85,012 bytes (about 83.0 KiB).
+
+IMPLEMENTATION NOTES
+Use font-display: swap and font-style: normal for both @font-face rules.
+Declare font-weight: 400 700 for Space Grotesk and 100 1000 for DM Sans.
+DM Sans can use font-optical-sizing: auto.
+Keep system font fallbacks for glyphs outside the Latin subset.
+These English-interface font subsets do not include Bengali glyphs.
+
+Exact URLs, file sizes and SHA-256 hashes are recorded in font-sources.json.

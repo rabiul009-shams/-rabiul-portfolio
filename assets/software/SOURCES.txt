@@ -1,0 +1,46 @@
+Software icon assets
+Downloaded 8 December 2026.
+
+Devicon SVGs are from the Devicon project; its MIT license is included as Devicon-LICENSE.txt.
+Adobe Substance icons are original Adobe-hosted application icons.
+Moho and RizomUV images are original assets linked by their respective official websites.
+Product names and marks identify the software used; they remain the property of their respective owners.
+
+photoshop.svg
+https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg
+
+illustrator.svg
+https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/illustrator/illustrator-original.svg
+
+after-effects.svg
+https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/aftereffects/aftereffects-original.svg
+
+maya.svg
+https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maya/maya-original.svg
+
+3ds-max.svg
+https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/threedsmax/threedsmax-original.svg
+
+figma.svg
+https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg
+
+canva.svg
+https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg
+
+rizomuv.png
+https://www.rizomuv.com/wp-content/uploads/2023/11/cropped-favicon-1-192x192.png
+
+moho.png
+https://moho.lostmarble.com/cdn/shop/files/moho-pro-14-logo_RGB_400.png?v=1689157252
+
+Devicon-LICENSE.txt
+https://cdn.jsdelivr.net/gh/devicons/devicon@latest/LICENSE
+
+substance-painter.svg
+https://www.adobe.com/content/dam/cc/icons/pt_appicon_256.svg
+
+substance-stager.svg
+https://www.adobe.com/content/dam/cc/icons/sg_appicon_256.svg
+
+moho-icon.png
+https://moho.lostmarble.com/cdn/shop/t/25/assets/icon_32x32.png?v=160645380920005535331775811362
