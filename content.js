@@ -12,7 +12,7 @@ window.PORTFOLIO_CONTENT = {
   // অন্য account যোগ করতে একইভাবে label ও url-সহ নতুন object যোগ করতে পারেন।
   socials: [
     { label: "LinkedIn", url: "" },
-    { label: "GitHub", url: "" },
+    { label: "GitHub", url: "https://github.com/rabiul009-shams" },
     { label: "Behance", url: "" },
     { label: "ArtStation", url: "" },
     { label: "YouTube", url: "" },
