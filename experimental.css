@@ -94,3 +94,9 @@ body.exp-motion-off .exp-marquee-track{animation:none}body.exp-motion-off .portr
 @media(max-width:350px){.exp-motion-toggle{font-size:8px}.brand{font-size:12px}}
 @media(prefers-reduced-motion:reduce){.exp-marquee-track,.portrait-orbit,.portrait-cross,.hero::before{animation:none!important}.exp-cursor{display:none!important}.exp-reveal{opacity:1!important;transform:none!important;transition:none!important}}
 @media(hover:none){.exp-cursor{display:none}}
+/* Contact section: keep a single social listing in the hero; center the closing CTA. */
+.contact-grid{grid-template-columns:minmax(0,1fr);gap:0;max-width:760px}
+.contact-copy{max-width:760px}
+.contact-copy>p:first-child{font-size:clamp(19px,2.4vw,27px)}
+.contact footer{margin-top:clamp(64px,7vw,110px)}
+@media(max-width:760px){.contact-grid{display:block;max-width:100%}.contact-copy{max-width:100%}}
